@@ -43,8 +43,8 @@ The system supports three types of examinations:
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
-   cd <project-folder>
+   git clone https://github.com/Susmita-Codes/Exam-Proctor.git
+   cd Exam-Proctor
    ```
 
 2. **Set up the Database (MariaDB):**
