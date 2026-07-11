@@ -9,7 +9,7 @@ An advanced, AI-powered online examination and proctoring system built with Flas
 - **Live Video Monitoring:** Captures the student's webcam feed continuously during the exam.
 - **Head Pose Estimation:** Tracks the student's head movements to ensure they are looking at the screen.
 - **Gaze Tracking:** Monitors eye movements to detect suspicious behavior.
-- **Object Detection (YOLOv3):** Scans the camera feed to detect unauthorized objects like cell phones or multiple people in the frame.
+- **Object Detection (YOLOv8):** Scans the camera feed to detect unauthorized objects like cell phones or multiple people in the frame.
 - **Tab Switching Detection:** Logs and warns students if they attempt to switch browser tabs during the test.
 
 ### 2. Comprehensive Exam Formats
@@ -36,7 +36,7 @@ The system supports three types of examinations:
 ## Tech Stack
 - **Backend:** Python 3.10, Flask
 - **Database:** MariaDB (via `mysqlclient`)
-- **Computer Vision / AI:** OpenCV, TensorFlow/Keras, DeepFace, YOLOv3, Dlib
+- **Computer Vision / AI:** OpenCV, TensorFlow/Keras, DeepFace, YOLOv8, Dlib
 - **Frontend:** HTML, CSS (Bootstrap), JavaScript, jQuery
 
 ## Installation & Setup
@@ -62,11 +62,7 @@ The system supports three types of examinations:
    pip install -r requirements.txt
    ```
 
-4. **Download YOLO Weights:**
-   Download the YOLOv3 pre-trained weights and place them in the `models/` directory:
-   [yolov3.weights](https://pjreddie.com/media/files/yolov3.weights)
-
-5. **Run the Application:**
+4. **Run the Application:**
    ```bash
    python app.py
    ```
